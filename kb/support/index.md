@@ -33,7 +33,7 @@ If no line fits, or the article's `escalate_if` applies, offer a support ticket 
 - [[membership/membership-statuses]] — What Applicant, Pending, Active, Qualified and Paused mean, what each can do, and how to move to the next one. · aka: what does my status mean; why am I pending; Applicant status; how to become Qualified; paused activation
 - [[membership/kyc-verification]] — Complete the two-part identity check (Sumsub and PayQuicker) within 30 days to leave Applicant status and unlock your account. · aka: KYC; ID verification; Sumsub; verification failed; upload passport; still Applicant
 - [[membership/activate-your-account]] — After verification, accept the WealthVentures Product Appendix and make one verified retail sale through your link to become Active. · aka: how do I activate; first sale; Product Appendix; go from Pending to Active; start earning
-- [[membership/compensation-plan-guide]] — The Compensation Plan is the only authoritative source for how bonuses are calculated; find it in the Back Office and at wealthquest.com/legal. · aka: comp plan; how do I get paid; bonus rules; how are commissions calculated; SITB; income streams
+- [[membership/compensation-plan-guide]] — The Compensation Plan is the only authoritative source for how bonuses are calculated; log in and open Compensation plan in the sidebar. · aka: comp plan; how do I get paid; bonus rules; how are commissions calculated; SITB; income streams
 
 ## In-app features
 - [[in-app-features/wallet-and-withdrawals]] — Earnings land in your Wallet every Friday 12:00 a.m. PT; withdraw the cash part to PayQuicker once both verifications have cleared. · aka: withdraw money; cash out; when do I get paid; PayQuicker; payout; wallet balance

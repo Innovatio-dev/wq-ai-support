@@ -2,7 +2,7 @@
 title: "Where to find the Compensation Plan"
 category: "WealthQuest membership"
 subcategory: null
-summary: "The Compensation Plan is the only authoritative source for how bonuses are calculated; find it in the Back Office and at wealthquest.com/legal."
+summary: "The Compensation Plan is the only authoritative source for how bonuses are calculated; log in and open Compensation plan in the sidebar."
 aliases:
   - "comp plan"
   - "how do I get paid"
@@ -20,7 +20,7 @@ escalate_if:
 cta:
   label: "Read the Compensation Plan"
   url: "/compensation-plan"
-updated: 2026-09-15
+updated: 2026-12-29
 ---
 
 # Where to find the Compensation Plan
@@ -29,10 +29,9 @@ The **WealthQuest Compensation Plan Agreement** (effective 10.08.2026) sets out 
 
 ## Where to read it
 
-- In the Back Office: **Assets → Legal documents → Compensation Plan**
-- Online: https://www.wealthquest.com/legal/compensation-plan
+Log in and open **Compensation plan** in the sidebar. On a phone, it's called **Compensation** in the menu. Customers and IBOs can both read it.
 
-Read it together with the IBO Agreement, the Policies and Procedures, the Income Disclosure Statement and the Privacy Policy, all under **Assets → Legal documents**.
+Read it together with the Income Disclosure Statement: https://www.wealthquest.com/legal/income-disclosure
 
 ## The Plan at a glance
 
