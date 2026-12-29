@@ -78,6 +78,11 @@ export const config = {
  */
 export const COMBOS = {
   support: {
+    'luna6-luna6': {
+      label: 'Luna 6 → Luna 6',
+      router: { model: 'gpt-6-luna', effort: 'none' },
+      answer: { model: 'gpt-6-luna', effort: 'low' },
+    },
     'luna-terra': {
       label: 'Luna → Terra',
       router: { model: 'gpt-5.6-luna', effort: 'none' },
@@ -113,7 +118,7 @@ export const COMBOS = {
   },
 };
 
-export const DEFAULT_COMBO = { support: 'luna-terra', comp: 'luna-sol' };
+export const DEFAULT_COMBO = { support: 'luna6-luna6', comp: 'luna-sol' };
 
 /** Resolve a combo key coming from a cookie/request; unknown keys fall back to the default. */
 export function resolveCombo(agent, key) {
