@@ -45,8 +45,8 @@ test('safety_identifier is a stable sha256 hex, not the raw session id', () => {
 
 test('model combos resolve only from the allow-list', () => {
   assert.equal(resolveCombo('support', 'luna-luna-fast').answer.model, 'gpt-5.6-luna');
-  assert.equal(resolveCombo('support', 'gpt-6-astra').key, 'luna-terra', 'unknown key → default');
-  assert.equal(resolveCombo('support', '__proto__').key, 'luna-terra');
+  assert.equal(resolveCombo('support', 'gpt-6-astra').key, 'luna6-luna6', 'unknown key → default');
+  assert.equal(resolveCombo('support', '__proto__').key, 'luna6-luna6');
   assert.equal(resolveCombo('comp', 'sol-only').router, null);
   assert.equal(resolveCombo('comp', undefined).agent.model, 'gpt-5.6-sol');
 });

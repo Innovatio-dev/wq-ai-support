@@ -46,6 +46,10 @@ function ticketTool(categories) {
   };
 }
 
+// The router's prompt (instructions + article index) is the same for everyone, but OpenRouter only reuses a
+// cached prompt within a session. One shared session for all router calls = cache hits across conversations.
+const ROUTER_SESSION_ID = 'wq-support-router';
+
 // Static prefixes, built once so they are byte-identical across calls → prompt caching kicks in.
 let ROUTER_INSTRUCTIONS = null;
 function routerInstructions() {
@@ -84,7 +88,7 @@ export async function runSupportTurn({ text, conv, combo, safetyId, user = null,
     max_output_tokens: 300,
     store: false,
     safety_identifier: safetyId,
-    session_id: conv.id,
+    session_id: ROUTER_SESSION_ID,
   });
   sse.send('usage', usageEvent({ step: 'router', model: combo.router.model, effort: combo.router.effort, usage: routeRes.usage, startedAt: t0 }));
 
