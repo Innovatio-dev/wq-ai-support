@@ -2,53 +2,52 @@
 title: "Lost your phone or 2FA device"
 category: "Manage your account"
 subcategory: "Security"
-summary: "Log in with a backup code if you lose your 2FA device, then set up 2FA again; without codes, support must verify you."
+summary: "Log in with a recovery code or an emailed code if you lose your authenticator, then set it up again on your new phone."
 aliases:
   - "new phone 2FA"
   - "lost authenticator"
   - "can't get 2FA code"
-  - "backup code"
+  - "recovery code"
   - "reset two factor"
 related:
   - "[[account/security/two-factor-authentication]]"
   - "[[account/logging-in/cant-log-in]]"
-  - "[[device-troubleshooting/manage-devices]]"
+  - "[[safety-privacy/suspicious-login-hacked-account]]"
 escalate_if:
-  - "member has no backup codes and no access to the 2FA device or SMS number"
-  - "member thinks the lost phone was stolen and is still logged in"
+  - "member has no recovery codes and the email option is not offered or does not work"
+  - "phone was stolen and the account shows activity the member does not recognize"
 cta:
-  label: "Security settings"
+  label: "Open Security settings"
   url: "/settings?tab=security"
-updated: 2026-09-15
+updated: 2026-12-29
 ---
 
 # Lost your phone or 2FA device
 
-## If you have a backup code
+## Log in without your authenticator app
 
-1. On the login page, enter your email and password (or use Google).
-2. On the code screen, select **Use a backup code**.
-3. Enter one of your saved backup codes. Each code works once.
-4. Go to **Profile settings → Security** and select **Reset two-factor authentication**.
-5. Set up your new phone and **save the new backup codes**. The old ones stop working.
+1. Log in with your email and password.
+2. On the **Two-step verification** screen, choose one of these:
+   - **Use a recovery code instead**: enter one of the codes you saved. Each works once.
+   - **Use email instead**, if it's shown: enter the 6-digit code we email you.
 
-## If you changed phones but still have the old one
+## Set it up on your new phone
 
-Most authenticator apps can transfer accounts to a new phone. Otherwise, log in using the old phone, then reset 2FA as in step 4 above.
+1. Go to **Profile settings > Security**.
+2. Enter a recovery code and click **Turn off**.
+3. Click **Set up** and scan the new QR code.
+4. Save your new recovery codes.
 
-## If you have no backup codes
+## If neither option works
 
-Open a ticket on the WealthQuest Support site under **Login → 2FA recovery**. For your protection we must confirm your identity before removing 2FA; this may include a fresh identity check. Allow up to 24 hours for our first reply.
+Contact support. We must confirm your identity before we remove two-factor authentication.
 
 ## If your phone was stolen
 
-1. From another device, log in and go to **Profile settings → Devices**.
-2. Select **Log out of all devices**.
-3. Change your password.
-4. Reset 2FA as above.
+Change your password as well. This signs out every other device.
 
 ## Related articles
 
 - [[account/security/two-factor-authentication]]
 - [[account/logging-in/cant-log-in]]
-- [[device-troubleshooting/manage-devices]]
+- [[safety-privacy/suspicious-login-hacked-account]]

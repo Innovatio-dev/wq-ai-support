@@ -12,7 +12,7 @@ aliases:
 related:
   - "[[membership/compensation-plan-guide]]"
   - "[[in-app-features/referral-links]]"
-  - "[[in-app-features/enroll-member]]"
+  - "[[membership/key-rules-every-ibo-should-know]]"
 escalate_if:
   - "member asks whether a specific post, video or ad is compliant"
   - "member reports another member making income claims"
@@ -20,7 +20,7 @@ escalate_if:
 cta:
   label: "Income Disclosure Statement"
   url: "https://www.wealthquest.com/legal/income-disclosure"
-updated: 2026-09-15
+updated: 2026-12-30
 ---
 
 # Rules for talking about earnings
@@ -45,7 +45,7 @@ Any statement about earnings must be consistent with, and supported by, the **In
 - Talk about the products and why you like them.
 - Say clearly that income isn't guaranteed and most people in direct selling earn little or nothing, with some losing money after fees.
 - Point people to the Income Disclosure Statement and Compensation Plan.
-- Mention the $99 + $29/month fees and the 14-day full refund.
+- Mention the costs: the $29.99 monthly license fee, the package it requires (from $99.99), and the 14-day refund on the license.
 
 ## When in doubt
 
@@ -55,4 +55,4 @@ Leave it out, or ask support before posting. Breaking these rules can lead to a 
 
 - [[membership/compensation-plan-guide]]
 - [[in-app-features/referral-links]]
-- [[in-app-features/enroll-member]]
+- [[membership/key-rules-every-ibo-should-know]]

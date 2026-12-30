@@ -85,7 +85,7 @@ const inbound = new Map([...articleSlugs].map((s) => [s, 0]));
 
 for (const path of articles) {
   const slug = slugOf(path);
-  const text = readFileSync(path, 'utf8');
+  const text = readFileSync(path, 'utf8').replace(/\r\n/g, '\n'); // Windows checkouts
   const fm = parseFrontmatter(text);
   if (!fm) { err(slug, 'missing YAML frontmatter'); continue; }
   if (fm.__error) { err(slug, fm.__error); continue; }

@@ -116,7 +116,7 @@ try {
   await shot(p, 'desktop-03c-followup-in-chat');
 
   // Article page.
-  await p.goto('/help/account/logging-in/reset-or-change-password');
+  await p.goto('/help/account/logging-in/how-to-log-in-and-reset-your-password');
   await p.waitForSelector('#sidebar .side-cat');
   await shot(p, 'desktop-05-article-top');
   await p.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
@@ -183,7 +183,7 @@ try {
   await captureLoading(p, `/ai?q=${encodeURIComponent(Q)}`, 'mobile-03a-ai-loading');
   await answerDone(p);
   await shot(p, 'mobile-04-ai-answer');
-  await p.goto('/help/account/logging-in/reset-or-change-password');
+  await p.goto('/help/account/logging-in/how-to-log-in-and-reset-your-password');
   await p.waitForSelector('#sidebar .side-cat');
   await shot(p, 'mobile-05-article');
   await p.goto('/chat');
@@ -204,7 +204,7 @@ try {
   await chatIdle(p);
   await shot(p, 'mobile-11-backoffice-comp');
   // No horizontal scroll at phone width on any page.
-  for (const u of ['/', '/ai?q=hello', '/chat', '/help/account/logging-in/reset-or-change-password', '/ticket', '/backoffice']) {
+  for (const u of ['/', '/ai?q=hello', '/chat', '/help/account/logging-in/how-to-log-in-and-reset-your-password', '/ticket', '/backoffice']) {
     await p.goto(u);
     await p.waitForTimeout(150);
     // Compare with the device width, not innerWidth: on mobile an overflowing page widens the layout viewport.

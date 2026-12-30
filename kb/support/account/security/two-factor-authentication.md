@@ -2,54 +2,48 @@
 title: "Turn on two-factor authentication (2FA)"
 category: "Manage your account"
 subcategory: "Security"
-summary: "Add a second login step with an authenticator app or SMS in Profile settings → Security, and save your backup codes."
+summary: "Add a code from an authenticator app to your login in Profile settings > Security, and save your recovery codes."
 aliases:
   - "2FA"
   - "two step verification"
   - "authenticator app"
-  - "security code"
-  - "backup codes"
+  - "recovery codes"
   - "MFA"
 related:
   - "[[account/security/lost-2fa-device]]"
+  - "[[account/logging-in/how-to-change-your-password]]"
   - "[[safety-privacy/suspicious-login-hacked-account]]"
-  - "[[account/logging-in/reset-or-change-password]]"
 escalate_if:
-  - "setup QR code fails to verify after checking phone time settings"
-  - "member did not turn on 2FA but is being asked for a code"
+  - "a correct authenticator code is refused during setup"
 cta:
-  label: "Turn on 2FA"
+  label: "Set up 2FA"
   url: "/settings?tab=security"
-updated: 2026-09-15
+updated: 2026-12-29
 ---
 
 # Turn on two-factor authentication (2FA)
 
-Two-factor authentication asks for a one-time code after your password, so a stolen password alone can't open your account. We strongly recommend it for everyone, especially once you have earnings in your Wallet.
+Two-factor authentication asks for a code from an app on your phone after you log in, so a stolen password isn't enough to open your account.
 
-## Set up 2FA with an authenticator app (recommended)
+## Set it up
 
-1. Install an authenticator app such as Google Authenticator, Microsoft Authenticator or 1Password.
-2. In the Back Office, go to **Profile settings → Security**.
-3. Under **Two-factor authentication**, select **Turn on**.
-4. Choose **Authenticator app** and scan the QR code with the app.
-5. Enter the 6-digit code the app shows and select **Verify**.
-6. **Save your 10 backup codes** somewhere safe (download or print them). Each works once.
+1. Install an authenticator app, such as Google Authenticator, 1Password or Authy.
+2. Go to **Profile settings > Security**.
+3. Next to **Authenticator app**, click **Set up**.
+4. Scan the QR code with the app and enter the 6-digit code it shows.
+5. **Save your recovery codes** somewhere safe. Each one works once if you lose your phone.
 
-## Set up 2FA by SMS
+Codes come from an app only. Text message codes aren't available for this.
 
-Choose **Text message** in step 4. We send codes to the verified mobile number on your account. SMS is less secure than an app but better than no 2FA.
+## Get new recovery codes or turn it off
 
-## Using 2FA
+1. In **Profile settings > Security**, enter a current code from your app or a recovery code.
+2. Click **Generate new recovery codes** or **Turn off**.
 
-After your password (or Google sign-in), enter the current code. Tick **Trust this device for 30 days** on your own computer to be asked less often.
-
-## Turn off 2FA
-
-Go to **Profile settings → Security → Two-factor authentication → Turn off**. You'll need your password and a current code.
+New recovery codes replace the old ones.
 
 ## Related articles
 
 - [[account/security/lost-2fa-device]]
+- [[account/logging-in/how-to-change-your-password]]
 - [[safety-privacy/suspicious-login-hacked-account]]
-- [[account/logging-in/reset-or-change-password]]

@@ -2,7 +2,7 @@
 title: "A tour of Profile settings"
 category: "Manage your account"
 subcategory: "Account settings"
-summary: "What each Profile settings tab does: General, Wallet, Devices, Billing, Security, Accessibility, Contact support and Help center."
+summary: "What each Profile settings tab does: General, Billing, Security, Notifications, Contact support and the Help center link."
 aliases:
   - "where are my settings"
   - "account settings"
@@ -10,45 +10,35 @@ aliases:
   - "profile settings tabs"
 related:
   - "[[account/profile-help/edit-profile]]"
-  - "[[in-app-features/wallet-and-withdrawals]]"
-  - "[[account/account-settings/contact-support]]"
+  - "[[payments-billing/how-to-add-change-or-remove-a-payment-card]]"
   - "[[account/security/two-factor-authentication]]"
+  - "[[account/account-settings/contact-support]]"
 escalate_if:
-  - "a settings tab is missing or shows an error for the member"
+  - "a settings tab shows an error"
 cta:
   label: "Open Profile settings"
   url: "/settings?tab=general"
-updated: 2026-09-15
+updated: 2026-12-29
 ---
 
 # A tour of Profile settings
 
-Select your **avatar** in the top-right corner of the Back Office, then **Profile settings**. Settings are grouped into eight tabs.
-
-## The tabs
+Click your name at the bottom of the sidebar to open **Profile settings**.
 
 | Tab | What you can do there |
 |---|---|
-| **General** | Name, photo, email, mobile number, address, time zone; disable your account |
-| **Wallet** | See your cash and Gold Points balances; connect PayQuicker; withdraw |
-| **Devices** | See where you're logged in; log out one or all devices |
-| **Billing** | Payment cards, billing address and business details |
-| **Security** | Password, sign-in methods (Google), two-factor authentication, backup codes |
-| **Accessibility** | Text size, theme, contrast, reduce motion |
-| **Contact support** | Open a ticket; view your open and past tickets |
-| **Help center** | Search help articles or ask the AI assistant |
+| **General** | Edit your name, display name, address, language and photo |
+| **Billing** | Manage saved cards and download receipts |
+| **Security** | Change your password, set up an authenticator app, or delete your account |
+| **Notifications** | Turn promotional emails and texts on or off; see [[device-troubleshooting/understand-your-notifications]] |
+| **Contact support** | Send a ticket to our team |
+| **Help center** | Opens the help articles |
 
-## Related places in the sidebar
-
-Some account items live in the main sidebar rather than Profile settings:
-
-- **Billing** (sidebar): subscription, renewal date, invoices, cancel license
-- **Memberships**: your membership status and verification progress
-- **Earnings** and **Transactions**: what you've earned and every Wallet movement
+Your balances are in **Wallet** in the sidebar, not in Profile settings.
 
 ## Related articles
 
 - [[account/profile-help/edit-profile]]
-- [[in-app-features/wallet-and-withdrawals]]
-- [[account/account-settings/contact-support]]
+- [[payments-billing/how-to-add-change-or-remove-a-payment-card]]
 - [[account/security/two-factor-authentication]]
+- [[account/account-settings/contact-support]]

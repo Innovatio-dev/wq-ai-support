@@ -1,61 +1,43 @@
 ---
-title: "Network and Members: see your team"
+title: "Members: search and export your team list"
 category: "In-app features"
 subcategory: null
-summary: "Network shows who personally enrolled whom (enroller tree); Members is a searchable list of your team with status and rank."
+summary: "Members lists the people in your organization; search, filter by rank, leg, status or product, and export the list to CSV."
 aliases:
-  - "enroller tree"
-  - "my team"
+  - "members list"
   - "downline list"
-  - "personally sponsored"
-  - "member list export"
+  - "export my team"
+  - "find a member"
+  - "personally sponsored list"
 related:
-  - "[[in-app-features/binary-tree]]"
-  - "[[in-app-features/rank-progress]]"
-  - "[[safety-privacy/data-export-and-deletion]]"
+  - "[[in-app-features/how-to-read-your-network]]"
+  - "[[in-app-features/how-to-read-your-binary-tree]]"
 escalate_if:
-  - "a member shows under the wrong sponsor"
-  - "member count differs between Network and Members for more than 24 hours"
+  - "someone in the member’s team is missing from the list"
 cta:
-  label: "Open Network"
-  url: "/direct-network"
-updated: 2026-09-15
+  label: "Open Members"
+  url: "/members"
+updated: 2026-12-29
 ---
 
-# Network and Members: see your team
+# Members: search and export your team list
 
-WealthQuest keeps two separate views of your team.
+**Members** is a searchable list of your team. To see who enrolled whom, use **Network**. To see where people are placed, use **Binary tree**.
 
-## Network (enroller tree)
-
-**Network** shows who personally enrolled whom, starting from you. It's used for your personally sponsored count, leadership lines and the Generational Match.
-
-1. Open **Network** in the sidebar.
-2. Expand a member to see the people they personally enrolled.
-3. Each row shows status, current rank and join date.
-
-## Members (list view)
-
-**Members** is a table of everyone in your organization.
+## Find someone
 
 1. Open **Members** in the sidebar.
-2. Filter by **status** (Applicant, Pending, Active, Qualified, Paused), **rank**, **leg** or **personally sponsored**.
-3. Sort by join date or rank.
-4. Select **Export CSV** to download the current view.
+2. Choose **All**, **Your downline** or **Your directs**.
+3. Search by name, country or sponsor, or open the filters: **Rank**, **Leg**, **Generation**, **Status**, **Product Active** and **Country**.
+4. Click a member to see their details.
 
-## Privacy
+## Export the list
 
-You see team members' display names, statuses and ranks, not their contact details, earnings or ID documents. Use exported lists only to support your own team, in line with the Privacy Policy.
+Click the export icon above the list. The CSV file contains the members you are currently viewing, so set your filters first.
 
-## Network vs. Binary tree
-
-| | Network | Binary tree |
-|---|---|---|
-| Shows | Who enrolled whom | Where each member is placed |
-| Used for | Personally sponsored counts, leadership lines, Generational Match | Weak-leg volume and rank |
+Use exported lists only to support your own team, and keep them private.
 
 ## Related articles
 
-- [[in-app-features/binary-tree]]
-- [[in-app-features/rank-progress]]
-- [[safety-privacy/data-export-and-deletion]]
+- [[in-app-features/how-to-read-your-network]]
+- [[in-app-features/how-to-read-your-binary-tree]]

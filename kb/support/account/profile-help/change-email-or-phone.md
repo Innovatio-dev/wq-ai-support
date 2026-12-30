@@ -2,58 +2,47 @@
 title: "Change your email address or mobile number"
 category: "Manage your account"
 subcategory: "Profile help"
-summary: "Change your login email or mobile number in Profile settings → General; both must be confirmed with a code."
+summary: "You can't change your login email or mobile number yourself yet; contact support and the team will update it."
 aliases:
   - "new email"
   - "update phone number"
   - "change mobile"
-  - "SMS verification"
   - "wrong email on account"
+  - "change login email"
 related:
+  - "[[account/account-settings/contact-support]]"
   - "[[account/profile-help/edit-profile]]"
-  - "[[account/logging-in/change-login-method]]"
-  - "[[safety-privacy/suspicious-login-hacked-account]]"
+  - "[[safety-privacy/one-account-per-person-phone-and-identity-rules]]"
 escalate_if:
-  - "member no longer has access to the old email and cannot confirm the change"
-  - "new mobile number is rejected as already in use"
-  - "email was changed without the member's knowledge"
+  - "member wants to change their email address or mobile number"
+  - "member no longer has access to their account email"
 cta:
-  label: "Edit contact details"
-  url: "/settings?tab=general"
-updated: 2026-09-15
+  label: "Contact support"
+  url: "/settings?tab=support"
+updated: 2026-12-29
 ---
 
 # Change your email address or mobile number
 
-Your email is your login and where we send receipts and payout notices. Your mobile number is used for SMS verification.
+Email and mobile number changes aren't available in Settings yet. Our support team makes them for you.
 
-## Change your email
+## How to request the change
 
-1. Go to **Profile settings → General**.
-2. Next to **Email**, select **Change**.
-3. Enter your new email and your current password.
-4. Enter the 6-digit code we send to the **new** address.
-5. We also notify your **old** address, so you'll know if someone else tries this.
+1. Go to **Profile settings > Contact support**.
+2. Enter an email address you can read now. We reply there, even if it isn't the one on your account.
+3. Choose the category **Manage your account**.
+4. Say what you want to change and give the new email address or mobile number.
+5. Click **Submit**.
 
-If you sign in with Google, changing your WealthQuest email does not change your Google account. Reconnect Google afterwards if the addresses differ; see [[account/logging-in/change-login-method]].
+If you can't log in, use the contact form on the login or help page.
 
-## Change your mobile number
+## Good to know
 
-1. Go to **Profile settings → General**.
-2. Next to **Mobile number**, select **Change**.
-3. Enter the new number, including country code.
-4. Enter the SMS code we send to it.
-
-Each mobile number can be verified on **one WealthQuest account only**. A number already used on another account is rejected.
-
-## Didn't get the code?
-
-- Email: check spam and wait up to 5 minutes, then select **Resend**. See also [[device-troubleshooting/notifications]].
-- SMS: check the country code and that your phone can receive short-code texts.
+- Each mobile number can be used on one WealthQuest account only.
+- We never ask for your password or login codes to make this change.
 
 ## Related articles
 
+- [[account/account-settings/contact-support]]
 - [[account/profile-help/edit-profile]]
-- [[account/logging-in/change-login-method]]
-- [[safety-privacy/suspicious-login-hacked-account]]
-- [[device-troubleshooting/notifications]]
+- [[safety-privacy/one-account-per-person-phone-and-identity-rules]]

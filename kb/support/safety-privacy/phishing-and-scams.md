@@ -12,21 +12,21 @@ aliases:
 related:
   - "[[safety-privacy/suspicious-login-hacked-account]]"
   - "[[account/security/two-factor-authentication]]"
-  - "[[in-app-features/gold-points-basics]]"
+  - "[[in-app-features/how-to-use-gold-points-gp-rewards]]"
 escalate_if:
   - "member entered their password, 2FA code or card details on a suspicious site"
   - "member reports someone impersonating WealthQuest staff or selling Gold Points"
 cta:
   label: "Report to support"
   url: "/settings?tab=support"
-updated: 2026-09-15
+updated: 2026-12-29
 ---
 
 # Spot phishing and scams
 
 ## WealthQuest will never
 
-- ask for your **password**, **2FA code** or **backup codes**,
+- ask for your **password**, **2FA code** or **recovery codes**,
 - ask for your **full card number** by email, chat, phone or social media,
 - ask you to pay fees to "unlock" or "release" a payout,
 - sell, buy or transfer **Gold Points** (they can't be transferred),
@@ -43,12 +43,12 @@ updated: 2026-09-15
 
 1. Don't use the link in the message. Type **wealthquest.com** yourself or use a bookmark.
 2. Log in and check your **notifications** (bell icon). Real account alerts appear there too.
-3. Unsure? Ask on the WealthQuest Support site with **Help with AI** or open a ticket.
+3. Unsure? Contact support before you click.
 
 ## If you clicked or shared something
 
-1. Change your password straight away.
-2. Log out all devices and turn on 2FA; see [[safety-privacy/suspicious-login-hacked-account]].
+1. Change your password straight away. This signs out every other device.
+2. Turn on 2FA; see [[safety-privacy/suspicious-login-hacked-account]].
 3. If you gave card details, call your bank.
 4. Forward the message to support so we can warn others.
 
@@ -56,4 +56,4 @@ updated: 2026-09-15
 
 - [[safety-privacy/suspicious-login-hacked-account]]
 - [[account/security/two-factor-authentication]]
-- [[in-app-features/gold-points-basics]]
+- [[in-app-features/how-to-use-gold-points-gp-rewards]]

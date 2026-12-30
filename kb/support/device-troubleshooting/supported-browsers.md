@@ -16,7 +16,7 @@ related:
 escalate_if:
   - "a feature fails on a supported browser version"
 cta: null
-updated: 2026-09-15
+updated: 2026-12-29
 ---
 
 # Supported browsers and devices

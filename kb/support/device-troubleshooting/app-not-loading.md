@@ -21,7 +21,7 @@ escalate_if:
 cta:
   label: "Contact support"
   url: "/settings?tab=support"
-updated: 2026-09-15
+updated: 2026-12-29
 ---
 
 # Back Office not loading or showing errors
@@ -36,9 +36,9 @@ Press **⌘R** (Mac) or **Ctrl+R** / **F5** (Windows). For a hard reload, add **
 
 Open another website. If it's slow too, restart your router or switch between Wi-Fi and mobile data.
 
-## 3. Check for a service notice
+## 3. Check the time
 
-The WealthQuest Support site shows a banner during planned maintenance or known issues. Commission calculation runs after the week closes on Monday at 11:59 p.m. PT, and some pages can be slower on Monday night and Tuesday morning.
+Commission calculation runs after the week closes on Monday at 11:59 p.m. PT, and some pages can be slower on Monday night and Tuesday morning.
 
 ## 4. Open a private window
 

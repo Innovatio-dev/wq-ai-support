@@ -2,7 +2,7 @@
 title: "How to contact WealthQuest Support"
 category: "Manage your account"
 subcategory: "Account settings"
-summary: "Get answers with Help with AI or Basic search, or open a ticket; the team replies by email within 24 hours."
+summary: "Ask Athena or search the help center, or send a ticket from Profile settings > Contact support; we reply by email within 24 hours."
 aliases:
   - "talk to a human"
   - "open a ticket"
@@ -14,41 +14,33 @@ related:
   - "[[account/logging-in/cant-log-in]]"
   - "[[safety-privacy/phishing-and-scams]]"
 escalate_if:
-  - "member asks for a human or says the AI answer did not help"
-  - "no reply to a ticket after 24 hours"
+  - "member asks to talk to a person"
 cta:
   label: "Contact support"
   url: "/settings?tab=support"
-updated: 2026-09-15
+updated: 2026-12-29
 ---
 
 # How to contact WealthQuest Support
 
-## Find an answer yourself
+## Send a ticket
 
-Go to **WealthQuest Support** (or **Profile settings → Help center**) and choose:
+1. Go to **Profile settings > Contact support**. If you can't log in, use the contact form on the login or help page.
+2. Check the email address. We reply there, so use one you can read.
+3. Select a category, for example **Payments & billing** or **Manage your account**.
+4. Describe the problem and attach screenshots if they help (JPG, PNG or PDF).
+5. Click **Submit**.
 
-- **Help with AI**: describe your problem in your own words and get an answer drawn from these help articles.
-- **Basic search**: search articles by keyword, or browse categories.
-
-## Open a ticket
-
-1. Go to **Profile settings → Contact support**. If you can't log in, use **Contact support** on the WealthQuest Support site.
-2. Pick a topic (Billing, Login, Verification, Payouts, Other).
-3. Describe the issue and attach screenshots if you can.
-4. Select **Submit**.
-
-We reply **by email within 24 hours**. You can follow your ticket under **Contact support → My tickets**.
+We reply **by email within 24 hours**.
 
 ## Tips for a faster answer
 
-- Write from the email address on your WealthQuest account.
-- Include your member ID (shown under your name in Profile settings).
-- For payment issues, include the invoice or transaction date.
+- Say what you tried and what you saw on screen.
+- For payment questions, include the date and amount.
 
 ## We will never ask for
 
-Your password, 2FA codes, backup codes or full card number. Anyone asking for these is not WealthQuest. See [[safety-privacy/phishing-and-scams]].
+Your password, login codes, recovery codes or full card number. See [[safety-privacy/phishing-and-scams]].
 
 ## Related articles
 
