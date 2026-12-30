@@ -122,7 +122,7 @@ export async function runSupportTurn({ text, conv, combo, safetyId, user = null,
   for await (const ev of streamResponse({
     model: combo.answer.model,
     instructions: prompt('support-answer'),
-    input: [{ role: 'developer', content: dev }, ...historyMessages(history, 8), { role: 'user', content: text }],
+    input: [{ role: 'developer', content: dev }, { role: 'user', content: questionInContext(history, text) }],
     tools: [ticketTool(categories)],
     tool_choice: 'auto',
     parallel_tool_calls: false,
@@ -152,6 +152,16 @@ export async function runSupportTurn({ text, conv, combo, safetyId, user = null,
   } else {
     addTurn(conv, 'assistant', answer || '(no answer)');
   }
+}
+
+/**
+ * The latest question, with the recent messages as one block of text (the way the router gets them). Sent as
+ * separate chat turns, they made the answer model open tickets for questions the articles answer.
+ */
+function questionInContext(history, text) {
+  if (!history.length) return text;
+  const lines = historyMessages(history, 8).map((m) => `${m.role === 'user' ? 'User' : 'Athena'}: ${m.content}`);
+  return `<conversation_so_far>\n${escapeTagText(lines.join('\n\n'))}\n</conversation_so_far>\n\nLatest user message:\n${text}`;
 }
 
 /** Validate tool arguments from the model before they reach the browser. */
