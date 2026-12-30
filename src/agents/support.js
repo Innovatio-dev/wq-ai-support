@@ -33,7 +33,7 @@ function ticketTool(categories) {
   return {
     type: 'function',
     name: 'create_support_ticket',
-    description: 'Draft a support ticket for the WealthQuest Support team. The user reviews the pre-filled form and submits it; nothing is sent until they do.',
+    description: 'Draft a support ticket for the WealthQuest Support team. The user reviews the pre-filled form and submits it; nothing is sent until they do. Only for a problem staff must solve, a question no provided article covers, or a user who asks for a person. Never for a how, when, where or how-much question that a provided article answers: answer that in text instead.',
     strict: true,
     parameters: {
       type: 'object',
@@ -115,7 +115,7 @@ export async function runSupportTurn({ text, conv, combo, safetyId, user = null,
     `Router intent: ${route.intent}. Reply language: ${route.reply_language || 'English'}.`,
     user
       ? `The user is signed in to WealthQuest${user.name ? ` as ${user.name}` : ''}${user.distributorId ? ` (distributor ${user.distributorId})` : ''}; a ticket is attached to their account automatically, so never ask for their email.`
-      : 'The user is a GUEST: not signed in (public help center or sign-in page). Never explain bonus, rank or commission rules or amounts to a guest.',
+      : 'The user is a GUEST: not signed in (public help center or sign-in page). Never explain bonus, rank or commission rules or amounts to a guest, and do not open a ticket for such a question: tell them to log in and ask there.',
     articles.length
       ? articles.map((a) => `<article path="${a.path}">\n${escapeTagText(a.text)}\n</article>`).join('\n\n')
       : 'No help-center article matched this message.',
