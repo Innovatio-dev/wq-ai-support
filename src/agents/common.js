@@ -53,5 +53,5 @@ export function historyMessages(turns, n = 8) {
 
 /** Escape text placed inside our pseudo-XML wrappers so article/user text can't close the tag. */
 export function escapeTagText(s) {
-  return String(s).replace(/<\/(article|plan_page|user_data)>/gi, '<\\/$1>');
+  return String(s).replace(/<\/(article|plan_page|user_data|conversation_so_far)>/gi, '<\\/$1>');
 }

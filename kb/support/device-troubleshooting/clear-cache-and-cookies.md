@@ -16,7 +16,7 @@ related:
 escalate_if:
   - "problem continues after clearing cache in two different browsers"
 cta: null
-updated: 2026-09-15
+updated: 2026-12-29
 ---
 
 # Clear your browser cache and cookies
@@ -51,7 +51,7 @@ Clearing the cache removes stored copies of pages; clearing cookies logs you out
 
 ## After clearing
 
-Close and reopen the browser, then log in again. If you use two-factor authentication, you'll be asked for a code because trusted-device cookies were removed.
+Close and reopen the browser, then log in again. If you use an authenticator app, you'll be asked for a code.
 
 ## Related articles
 

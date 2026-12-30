@@ -1,56 +1,36 @@
 ---
-title: "Change language and accessibility settings"
+title: "Change the language"
 category: "Manage your account"
 subcategory: "Profile help"
-summary: "Switch the Back Office language with the flag in the top bar and adjust text size, contrast and motion in Accessibility."
+summary: "Switch the site language with the flag in the top bar; translations are automatic and the English version is the authoritative one."
 aliases:
   - "change language"
   - "translate back office"
-  - "bigger text"
-  - "dark mode"
-  - "reduce motion"
+  - "site in Spanish"
+  - "language flag"
 related:
-  - "[[account/account-settings/profile-settings-overview]]"
   - "[[account/profile-help/edit-profile]]"
   - "[[device-troubleshooting/supported-browsers]]"
 escalate_if:
-  - "part of the Back Office stays in the wrong language after switching"
-  - "member reports a screen-reader or keyboard navigation barrier"
+  - "the language menu is missing on every page"
 cta:
-  label: "Open Settings"
-  url: "/settings?tab=general"
-updated: 2026-09-15
+  label: "Open your Dashboard"
+  url: "/dashboard"
+updated: 2026-12-29
 ---
 
-# Change language and accessibility settings
+# Change the language
 
-## Change the language
-
-1. Select the **language flag** in the top bar of the Back Office.
+1. Select the **flag** in the top bar.
 2. Pick a language from the list.
 
-The page reloads in the new language. Your choice is saved to your account, so it follows you to other devices. Emails from WealthQuest use the same language.
+## Good to know
 
-Legal documents (IBO Agreement, Compensation Plan, Policies and Procedures) are binding in their published version; translations are provided for convenience.
-
-## Accessibility settings
-
-1. Select your avatar, then **Profile settings**.
-2. Open the **Accessibility** tab.
-3. Adjust:
-   - **Text size**: Default, Large or Extra large
-   - **Theme**: Light, Dark or match your device
-   - **High contrast**
-   - **Reduce motion** (turns off animations in charts and the Binary tree)
-4. Changes apply immediately.
-
-## Keyboard shortcuts
-
-- **⌘K** (Mac) or **Ctrl+K** (Windows): open global search
-- **Esc**: close dialogs and search
+- Pages are translated automatically by Google. The English version is the authoritative one, including for legal documents.
+- The flag isn't shown on pages where you enter card details, so those pages stay in English.
+- For larger text, use your browser's zoom: **Ctrl** and **+** on Windows, or **⌘** and **+** on Mac.
 
 ## Related articles
 
-- [[account/account-settings/profile-settings-overview]]
 - [[account/profile-help/edit-profile]]
 - [[device-troubleshooting/supported-browsers]]

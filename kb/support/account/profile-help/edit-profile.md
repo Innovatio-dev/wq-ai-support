@@ -2,57 +2,53 @@
 title: "Update your profile details"
 category: "Manage your account"
 subcategory: "Profile help"
-summary: "Edit your display name, photo, address and time zone in Profile settings → General; legal name changes need support."
+summary: "Edit your name, display name, address, language and photo in Profile settings > General; email and country changes need support."
 aliases:
   - "change my name"
+  - "display name"
   - "profile picture"
   - "update address"
   - "edit profile"
-  - "change time zone"
 related:
   - "[[account/profile-help/change-email-or-phone]]"
+  - "[[membership/how-to-verify-your-identity-kyc]]"
   - "[[account/account-settings/profile-settings-overview]]"
-  - "[[membership/kyc-verification]]"
 escalate_if:
-  - "member needs to change their legal name (must match verified KYC identity)"
-  - "member needs to change country of residence"
-  - "profile photo was rejected and member disagrees"
+  - "member needs to change their country"
+  - "member needs to change their name after their identity was verified"
 cta:
   label: "Edit profile"
   url: "/settings?tab=general"
-updated: 2026-09-15
+updated: 2026-12-29
 ---
 
 # Update your profile details
 
-Most profile details can be changed by you at any time. A few are tied to your verified identity and need our team.
+Most profile details are yours to change at any time in **Profile settings > General**.
 
-## Edit your profile
+## Edit your details
 
-1. Select your avatar, then **Profile settings**.
-2. The **General** tab opens.
-3. Edit any of the following:
-   - **Display name** (shown to your team in Network and Members)
-   - **Profile photo** (JPG or PNG, up to 5 MB)
-   - **Postal address**
-   - **Time zone** (used for dates in your Back Office; commission periods always run on Pacific Time)
-4. Select **Save changes**.
+1. Click your name at the bottom of the sidebar and open **Profile settings**.
+2. In **General**, edit your details.
+3. Click **Save changes**.
 
-## Details you can't change yourself
+## Your two names
 
-| Detail | Why | What to do |
-|---|---|---|
-| Legal first and last name | Must match your verified identity and your PayQuicker account | Contact support with proof of the change |
-| Date of birth | Part of your KYC record | Contact support |
-| Country of residence | Affects verification and payouts | Contact support |
-| Sponsor and tree position | Fixed at enrollment | Cannot be changed |
+- **Full name** must match your ID.
+- **Display name** is what your team and other members see. Turn on **Show my full name to other members** if you want them to see your full name instead.
 
-## Your profile photo
+## Change your photo
 
-Use a clear photo of yourself or your business logo. Photos with income claims, cash, or luxury items used to imply earnings are removed under our earnings claims rules.
+In **Profile picture**, upload a PNG or JPG of at least 128 x 128 pixels, position it and save.
+
+## What you can't change yourself
+
+- **Email and mobile number**: see [[account/profile-help/change-email-or-phone]].
+- **Country**: contact support if it's wrong.
+- **Referrer and tree position**: these can't be changed after you join.
 
 ## Related articles
 
 - [[account/profile-help/change-email-or-phone]]
+- [[membership/how-to-verify-your-identity-kyc]]
 - [[account/account-settings/profile-settings-overview]]
-- [[safety-privacy/earnings-claims-rules]]

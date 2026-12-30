@@ -1,8 +1,8 @@
 ---
-title: "Download or delete your personal data (GDPR)"
+title: "Ask for a copy of your personal data or its deletion"
 category: "Safety & privacy"
 subcategory: null
-summary: "Request a copy of your personal data or ask for it to be deleted; some records must be kept by law."
+summary: "Email compliance@wealthquest.com for a copy of your data or a formal privacy request; you can delete your account in Profile settings > Security."
 aliases:
   - "GDPR request"
   - "export my data"
@@ -10,55 +10,38 @@ aliases:
   - "right to be forgotten"
   - "privacy request"
 related:
-  - "[[account/account-settings/disable-account]]"
-  - "[[membership/kyc-verification]]"
-  - "[[in-app-features/network-and-members]]"
+  - "[[account/account-settings/how-to-delete-your-account-customers]]"
+  - "[[account/account-settings/how-to-delete-your-account-ibos]]"
+  - "[[account/account-settings/contact-support]]"
 escalate_if:
-  - "any request to delete personal data (always create a ticket)"
-  - "data export not delivered within 30 days"
-  - "member asks about data held by Sumsub or PayQuicker"
+  - "member has not had a reply to a privacy request"
 cta:
-  label: "Privacy Policy"
+  label: "Read the Privacy Policy"
   url: "/privacy-policy"
-updated: 2026-09-15
+updated: 2026-12-29
 ---
 
-# Download or delete your personal data (GDPR)
+# Ask for a copy of your personal data or its deletion
 
-You have the right to access, correct and, in many cases, delete your personal data. The **Privacy Policy** explains what we collect and why.
+The **Privacy Policy** explains what we collect, why, and which rights you have where you live.
 
-## Download a copy of your data
+## Make a privacy request
 
-1. Go to **Profile settings → Contact support**.
-2. Choose **Privacy → Export my data**.
-3. Confirm with your password (and 2FA code if on).
+Email **compliance@wealthquest.com** from the address on your account and say what you need, for example a copy of your data, a correction or deletion.
 
-We email a secure download link, usually within a few days and no later than 30 days. It includes your profile, membership history, sales and earnings records, invoices and support tickets. The link expires after 7 days.
+## Delete your account
 
-## Correct your data
+You can do this yourself in **Profile settings > Security > Delete account**. It's permanent. Read the guide for your account type first:
 
-Update most details yourself in **Profile settings → General**. For your legal name or date of birth, contact support.
-
-## Delete your data
-
-1. Withdraw any cash balance and download anything you need.
-2. Go to **Profile settings → Contact support → Privacy → Delete my data**.
-3. We confirm your identity and reply by email.
-
-Deletion is **permanent** and closes your account. Your tree position stays in the structure as an empty position.
+- [[account/account-settings/how-to-delete-your-account-customers]]
+- [[account/account-settings/how-to-delete-your-account-ibos]]
 
 ## What we must keep
 
-Some records are kept for the period the law requires, even after deletion: invoices and payment records, tax records of commissions paid, and identity (KYC/AML) records. These are restricted and used only for legal purposes.
-
-Identity documents are processed by **Sumsub** and **PayQuicker**, who hold their own records under their privacy policies.
-
-## Only need a break?
-
-Disabling your account keeps your data and can be undone; see [[account/account-settings/disable-account]].
+Identity, payment and tax records are kept for as long as the law requires, then deleted.
 
 ## Related articles
 
-- [[account/account-settings/disable-account]]
-- [[membership/kyc-verification]]
-- [[in-app-features/network-and-members]]
+- [[account/account-settings/how-to-delete-your-account-customers]]
+- [[account/account-settings/how-to-delete-your-account-ibos]]
+- [[account/account-settings/contact-support]]

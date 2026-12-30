@@ -6,14 +6,14 @@ import { loadKnowledgeBases, parseFrontmatter, normalizePath, ctaHref } from '..
 const kb = loadKnowledgeBases();
 
 test('both vaults load every index entry', () => {
-  assert.equal(kb.support.paths.length, 39);
+  assert.equal(kb.support.paths.length, 69);
   assert.equal(kb.compplan.paths.length, 21);
 });
 
 test('allow-list keeps only index paths; traversal, absolute and unknown paths are dropped', () => {
   const out = kb.support.resolvePaths([
     '[[account/logging-in/cant-log-in]]',
-    '/help/membership/kyc-verification.md',
+    '/help/membership/how-to-verify-your-identity-kyc.md',
     '../../../etc/passwd',
     '/etc/passwd',
     'account/../../server',
@@ -24,7 +24,7 @@ test('allow-list keeps only index paths; traversal, absolute and unknown paths a
     42,
     'x'.repeat(500),
   ]);
-  assert.deepEqual(out, ['account/logging-in/cant-log-in', 'membership/kyc-verification']);
+  assert.deepEqual(out, ['account/logging-in/cant-log-in', 'membership/how-to-verify-your-identity-kyc']);
 });
 
 test('allow-list caps and de-duplicates', () => {
@@ -51,11 +51,11 @@ test('frontmatter parser handles scalars, lists, one-level maps and null', () =>
 });
 
 test('article sent to the model keeps only title, escalate_if and cta from the frontmatter', () => {
-  const t = kb.support.articleForModel('account/logging-in/reset-or-change-password');
-  assert.match(t, /^title: How to reset or change your WealthQuest password/);
+  const t = kb.support.articleForModel('account/logging-in/how-to-change-your-password');
+  assert.match(t, /^title: How to change your password/);
   assert.match(t, /escalate_if:/);
   assert.match(t, /cta: Change your password/);
-  assert.doesNotMatch(t, /aliases|summary:|updated:/);
+  assert.doesNotMatch(t, /aliases|summary:|updated:|source:/);
 });
 
 test('tree and ticket categories mirror the help center', () => {
@@ -67,10 +67,10 @@ test('tree and ticket categories mirror the help center', () => {
 });
 
 test('article render data: H1 and Related section removed, wikilinks become /help links', () => {
-  const a = kb.support.articleRenderData('account/logging-in/reset-or-change-password');
+  const a = kb.support.articleRenderData('account/logging-in/how-to-change-your-password');
   assert.doesNotMatch(a.body_markdown, /^# /m);
   assert.doesNotMatch(a.body_markdown, /## Related articles/);
-  assert.equal(a.related.length, 4);
+  assert.equal(a.related.length, 3);
   assert.equal(a.cta.label, 'Change your password');
   const g = kb.support.articleRenderData('membership/compensation-plan-guide');
   assert.doesNotMatch(g.body_markdown, /\[\[/);
@@ -87,4 +87,24 @@ test('no article CTA points at the demo Back Office (it 404s in production)', ()
     const url = kb.support.get(p).meta.cta?.url;
     if (url) assert.match(url, /^(\/(?!backoffice)|https:\/\/)/, `${p}: ${url}`);
   }
+});
+
+test('bonus and rank articles from the main app are available', () => {
+  for (const slug of ['how-the-fast-5-bonus-works', 'how-the-launch-bonus-works', 'understand-the-rank-ladder-and-daily-pay', 'how-to-earn-and-use-refer-4-codes']) {
+    assert.ok(kb.support.paths.includes(`in-app-features/${slug}`), slug);
+  }
+});
+
+test('no article shows prices or menus from before the packages (Starter, All-Star, MVP)', () => {
+  for (const p of kb.support.paths) {
+    const text = kb.support.articleForModel(p);
+    assert.doesNotMatch(text, /\$(499\.97|199\.97|129\.98|399\.89)|\$99\.99 (one-time )?activation|\*\*Memberships|Memberships >/, p);
+  }
+});
+
+// The app replaced its sign-up, password reset and agreement screens after its help articles were written.
+test('articles describe the current sign-up, password reset and agreement screens', () => {
+  const old = /How would you use WealthQuest|Request reset link|Update Password|Continue to PayQuicker|Sign & continue|four activation steps/;
+  for (const p of kb.support.paths) assert.doesNotMatch(kb.support.articleForModel(p), old, p);
+  assert.match(kb.support.articleForModel('account/logging-in/how-to-create-your-wealthquest-account'), /Do you want to build a business/);
 });

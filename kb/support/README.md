@@ -6,7 +6,7 @@ A Karpathy-style "LLM wiki" for the WealthQuest support agent: plain Markdown fi
 
 ```
 kb-support/
-  index.md                  router file; the agent reads this first (keep under ~3,500 tokens)
+  index.md                  router file; the agent reads this first (generated; keep under ~5,000 tokens)
   log.md                    append-only change log
   README.md                 this file (schema and rules)
   _lint.mjs                 validator (Node 22, no dependencies)
@@ -28,16 +28,17 @@ Folder names and display names match the WealthQuest Support help center categor
 
 ```yaml
 ---
-title: "How to reset or change your WealthQuest password"   # H1 uses the same text
+title: "How to change your password"   # H1 uses the same text
 category: "Manage your account"         # one of the six display names above
 subcategory: "Logging in"               # required under "Manage your account"; null everywhere else
 summary: "One sentence, 25 words or fewer; reused verbatim in index.md."
 aliases:                                # 3 to 6 phrasings users actually type
   - "forgot password"
 related:                                # 2 to 4 [[path/slug]] links, no .md
-  - "[[account/logging-in/cant-log-in]]"
+  - "[[account/logging-in/log-out]]"
 escalate_if:                            # when the agent must offer a support ticket
-  - "account locked after 5 failed attempts and still locked after 30 minutes"
+  - "still locked out after waiting 15 minutes"
+audience: "members"                     # optional; bonus/rank/commission rules: the agent never uses the article for guests
 cta:                                    # optional; or `cta: null`
   label: "Change your password"
   url: "/settings?tab=security"
@@ -56,18 +57,31 @@ The linter parses a small YAML subset: scalars, `null`, block lists (`  - item`)
 
 Length: 150 to 400 words. Write in the second person, plain language, no filler.
 
+## Imported articles
+
+Articles with `source: main-app-help` are copied from the main app's help center. **Don't edit them here**: the next import overwrites them. Put corrections, aliases and escalation rules in `scripts/help-articles.config.mjs`, then run from the repo root:
+
+```
+git -C ../wealth-quest fetch origin
+node scripts/import-help-articles.mjs
+node kb/support/_lint.mjs
+```
+
+If the main app's article is older than the app itself, put the whole corrected text in `scripts/help-overrides/<number>.md`; the import stops when the main app changes that article.
+
+The script also rebuilds `index.md` from every article, ours included. If a correction no longer matches the main app's text, or an article was added or removed there, it stops without writing anything. Articles marked `hold` go to `kb/support-review/`, which the agent cannot read.
+
 ## Content rules
 
 - **Never promise or imply income.** Compensation stays brief and links to [[membership/compensation-plan-guide]] (which links to the full plan). Detailed rules live in the separate `kb-compplan` vault.
-- Facts that must stay consistent across articles: $99 activation + $29/month license; 14-day full refund; 24-hour grace period after a failed payment; KYC through Sumsub **and** PayQuicker, Applicant status up to 30 days; commission week Tuesday 12:00 a.m. to Monday 11:59 p.m. PT; payout to Wallet Friday 12:00 a.m. PT; 90% cash / 10% Gold Points; tickets answered by email within 24 hours; WealthVentures is the only live product line; GoldMind and Liquid Gold are not live and unrelated to Gold Points.
-- Slugs are kebab-case and never renamed. If users use a new phrase, add an alias instead.
+- Facts that must stay consistent across articles: license $29.99/month with no activation fee, requires a Starter; Starter $99.99 once, All-Star $299.99 then $69.97/month, MVP $599.99 then $99.97/month; 14-day refund on the license only; commission week Tuesday 12:00 AM to Monday 11:59 PM PT, paid Friday; 90% USD / 10% Gold Points; tickets answered by email within 24 hours; a new password signs out every other device; reset links last 60 minutes. Gold Points never expire and are never forfeited on cancel (main app Terms, section 8), but only IBOs can spend them. The main app is the source of truth, not the older plan in `kb/compplan`.
+- Slugs are kebab-case; imported ones follow the main app's. If users use a new phrase, add an alias instead.
 
 ## Add or change an article
 
 1. Create `<folder>/<slug>.md` using the frontmatter and body templates above.
 2. Link it from at least one existing article's body or `related` list (no orphans), and link out to 2 to 4 related articles.
-3. Add one line to `index.md` under its category or subcategory:
-   `- [[folder/slug]] — <summary> · aka: <alias1>; <alias2>; ...`
+3. Run `node scripts/import-help-articles.mjs` from the repo root; it adds the article to `index.md`.
 4. Append to `log.md`: `## [YYYY-MM-DD] ingest | <title>` (use `update` for edits, `delete` for removals).
 5. Run `node _lint.mjs` and fix everything it reports.
 

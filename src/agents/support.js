@@ -8,6 +8,9 @@ import { streamResponse, createResponse } from '../openai.js';
 import { prompt, usageEvent, parseJsonOutput, routerContext, historyMessages, escapeTagText } from './common.js';
 import { addTurn } from '../conversations.js';
 
+/** Articles with bonus, rank and commission rules (`audience: members`): signed-in members only. Guests get this one instead. */
+const PLAN_GUIDE = 'membership/compensation-plan-guide';
+
 export const TICKET_DRAFT_TEXT = 'We will get this sorted.\n\nPlease provide details below so the team can follow up via email.';
 const REFUSAL_TEXT = "Sorry, I can't help with that. I can help with questions about your WealthQuest account, billing, membership and Back Office features.";
 
@@ -30,7 +33,7 @@ function ticketTool(categories) {
   return {
     type: 'function',
     name: 'create_support_ticket',
-    description: 'Draft a support ticket for the WealthQuest Support team. The user reviews the pre-filled form and submits it; nothing is sent until they do.',
+    description: 'Draft a support ticket for the WealthQuest Support team. The user reviews the pre-filled form and submits it; nothing is sent until they do. Only for a problem staff must solve, a question no provided article covers, or a user who asks for a person. Never for a how, when, where or how-much question that a provided article answers: answer that in text instead.',
     strict: true,
     parameters: {
       type: 'object',
@@ -100,7 +103,10 @@ export async function runSupportTurn({ text, conv, combo, safetyId, user = null,
   }
 
   // ---- 2. Allow-list: only paths present in index.md can be loaded ----
-  const paths = kb.resolvePaths(route.paths, 3);
+  let paths = kb.resolvePaths(route.paths, 3);
+  if (!user && paths.some((p) => kb.get(p).meta.audience === 'members')) {
+    paths = kb.resolvePaths([...paths.filter((p) => kb.get(p).meta.audience !== 'members'), PLAN_GUIDE], 3);
+  }
   const articles = paths.map((p) => ({ path: kb.get(p).path, title: kb.get(p).meta.title, text: kb.articleForModel(p) }));
   sse.send('status', { text: 'Writing your answer…', intent: route.intent, articles: articles.map(({ path, title }) => ({ path, title })) });
 
@@ -109,7 +115,7 @@ export async function runSupportTurn({ text, conv, combo, safetyId, user = null,
     `Router intent: ${route.intent}. Reply language: ${route.reply_language || 'English'}.`,
     user
       ? `The user is signed in to WealthQuest${user.name ? ` as ${user.name}` : ''}${user.distributorId ? ` (distributor ${user.distributorId})` : ''}; a ticket is attached to their account automatically, so never ask for their email.`
-      : 'The user is not signed in (public help center or sign-in page).',
+      : 'The user is a GUEST: not signed in (public help center or sign-in page). Never explain bonus, rank or commission rules or amounts to a guest, and do not open a ticket for such a question: tell them to log in and ask there.',
     articles.length
       ? articles.map((a) => `<article path="${a.path}">\n${escapeTagText(a.text)}\n</article>`).join('\n\n')
       : 'No help-center article matched this message.',
@@ -122,7 +128,7 @@ export async function runSupportTurn({ text, conv, combo, safetyId, user = null,
   for await (const ev of streamResponse({
     model: combo.answer.model,
     instructions: prompt('support-answer'),
-    input: [{ role: 'developer', content: dev }, ...historyMessages(history, 8), { role: 'user', content: text }],
+    input: [{ role: 'developer', content: dev }, { role: 'user', content: questionInContext(history, text) }],
     tools: [ticketTool(categories)],
     tool_choice: 'auto',
     parallel_tool_calls: false,
@@ -152,6 +158,16 @@ export async function runSupportTurn({ text, conv, combo, safetyId, user = null,
   } else {
     addTurn(conv, 'assistant', answer || '(no answer)');
   }
+}
+
+/**
+ * The latest question, with the recent messages as one block of text (the way the router gets them). Sent as
+ * separate chat turns, they made the answer model open tickets for questions the articles answer.
+ */
+function questionInContext(history, text) {
+  if (!history.length) return text;
+  const lines = historyMessages(history, 8).map((m) => `${m.role === 'user' ? 'User' : 'Athena'}: ${m.content}`);
+  return `<conversation_so_far>\n${escapeTagText(lines.join('\n\n'))}\n</conversation_so_far>\n\nLatest user message:\n${text}`;
 }
 
 /** Validate tool arguments from the model before they reach the browser. */

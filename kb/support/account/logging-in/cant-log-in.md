@@ -2,78 +2,65 @@
 title: "Can't log in to WealthQuest"
 category: "Manage your account"
 subcategory: "Logging in"
-summary: "Step-by-step checks when you can't log in: wrong password, Google sign-in, 2FA codes, locked account or a page that won't load."
+summary: "Checks for when you can't log in: wrong password, email login code, authenticator codes, too many attempts, or a page that won't load."
 aliases:
   - "login not working"
   - "cannot sign in"
   - "account locked"
   - "stuck on login page"
-  - "invalid credentials"
+  - "email me a login code"
+  - "log in with Google"
 related:
-  - "[[account/logging-in/reset-or-change-password]]"
+  - "[[account/logging-in/how-to-log-in-and-reset-your-password]]"
   - "[[account/security/lost-2fa-device]]"
   - "[[device-troubleshooting/app-not-loading]]"
   - "[[safety-privacy/suspicious-login-hacked-account]]"
 escalate_if:
-  - "account locked after 5 attempts and still locked after 30 minutes"
-  - "member lost both their 2FA device and backup codes"
-  - "member sees 'account disabled' or 'account suspended'"
+  - "still locked out after waiting 15 minutes and resetting the password"
+  - "member lost both their authenticator device and recovery codes"
+  - "member sees that the account is locked, suspended or closed"
   - "member believes someone else changed their email or password"
 cta:
   label: "Reset password"
   url: "/forgot-password"
-updated: 2026-09-15
+updated: 2026-12-29
 ---
 
 # Can't log in to WealthQuest
 
-Work through these checks in order. Most login problems are solved by step 2 or 3.
+Work through these checks in order.
 
-## 1. Check how you signed up
+## 1. Try a login code instead of your password
 
-WealthQuest supports two ways to log in:
+On the login page, select **Email me a login code instead**, enter your email and use the code we send. Codes last 10 minutes.
 
-- **Email and password**
-- **Continue with Google**
+You can log in with your password or an emailed code. Google sign-in isn't available.
 
-If you enrolled with Google, there is no WealthQuest password. Select **Continue with Google** and pick the same Google account you used before.
+## 2. Reset your password
 
-## 2. Wrong password
+Select **Forgot password?** on the login page. See [[account/logging-in/how-to-log-in-and-reset-your-password]].
 
-1. Select **Forgot password?** on the login page.
-2. Follow the email link to set a new password.
+## 3. Too many attempts
 
-See [[account/logging-in/reset-or-change-password]].
+After many wrong passwords, logging in is blocked for **15 minutes**. Wait, then try again with the correct password or reset it.
 
-## 3. Account locked
+## 4. Authenticator code not accepted
 
-After **5 failed attempts**, your account is locked for **30 minutes**. Wait, then try once more with the correct password or reset it.
-
-## 4. Two-factor code not accepted
-
-- Make sure your phone's time is set automatically; authenticator codes depend on it.
-- Use the newest code; each one is valid for 30 seconds.
-- Lost your phone? Use a backup code. See [[account/security/lost-2fa-device]].
+- Set your phone's time to automatic; authenticator codes depend on it.
+- Use the newest code in your app.
+- Lost your phone? Select **Use a recovery code instead**. See [[account/security/lost-2fa-device]].
 
 ## 5. The login page won't load or keeps refreshing
 
-- Try a private/incognito window.
-- Clear cache and cookies for wealthquest.com.
-- Use a supported browser.
+Try a private window, then clear cookies for wealthquest.com. See [[device-troubleshooting/app-not-loading]].
 
-See [[device-troubleshooting/app-not-loading]].
+## 6. Your account is locked, suspended or closed
 
-## 6. "Account disabled" or "suspended"
-
-If you disabled your own account, contact support to reactivate it. A suspended account needs our team to review it; open a ticket from the support site.
-
-## Still stuck?
-
-Go to **WealthQuest Support → Contact support** and include your account email and a screenshot of any error. We reply by email within 24 hours.
+Our team needs to look at it. Contact support and include your account email and a screenshot of the message.
 
 ## Related articles
 
-- [[account/logging-in/reset-or-change-password]]
+- [[account/logging-in/how-to-log-in-and-reset-your-password]]
 - [[account/security/lost-2fa-device]]
 - [[device-troubleshooting/app-not-loading]]
 - [[safety-privacy/suspicious-login-hacked-account]]

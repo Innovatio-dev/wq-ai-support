@@ -2,7 +2,7 @@
 title: "Requesting a refund within 14 days"
 category: "Payments & billing"
 subcategory: null
-summary: "New members can cancel within 14 days of enrollment for any reason and get a full refund of fees paid."
+summary: "New IBOs can cancel the IBO License within 14 days of enrollment and get their license fees back; WealthVentures memberships are not refundable."
 aliases:
   - "money back"
   - "refund my activation fee"
@@ -10,47 +10,39 @@ aliases:
   - "I want a refund"
   - "14 day guarantee"
 related:
-  - "[[payments-billing/cancel-subscription]]"
-  - "[[payments-billing/license-fees-explained]]"
-  - "[[membership/kyc-verification]]"
+  - "[[membership/how-to-cancel-or-restore-your-ibo-license]]"
+  - "[[membership/how-to-become-an-ibo]]"
+  - "[[account/account-settings/contact-support]]"
 escalate_if:
-  - "member asks for a refund and is within 14 days of enrollment (agent cannot issue refunds)"
-  - "member asks for a refund after 14 days"
-  - "refund was approved but has not arrived after 10 business days"
-  - "application was declined after 30 days in Applicant status"
+  - "member asks for a refund"
+  - "an approved refund has not arrived"
 cta:
   label: "Contact support"
   url: "/settings?tab=support"
-updated: 2026-09-15
+updated: 2026-12-29
 ---
 
 # Requesting a refund within 14 days
 
-Every new WealthQuest member has **14 days from enrollment** to cancel for any reason and receive a **full refund** of the fees paid (activation fee and monthly license).
+If you enrolled as an IBO, you can cancel the IBO License within **14 days of enrollment** for any reason and get a full refund of the license fees you paid (activation and monthly or annual fee).
 
-## How to request a refund
+## How to request it
 
-1. Go to **Profile settings → Contact support**.
-2. Choose **Billing → Refund request**.
-3. Include the email on your account and the date you enrolled.
-4. Submit. Our team replies by email within 24 hours.
+1. Go to **Profile settings > Contact support**.
+2. Choose the category **Payments & billing**.
+3. Say that you want a refund and give the date you enrolled.
+4. Click **Submit**. We reply by email within 24 hours.
 
-Once approved, the refund goes back to the original card. Most banks show it within 5–10 business days.
+## Other products
 
-## Declined applications
-
-If your identity verification does not clear within 30 days, your application is automatically declined and the declined-application refund rule in your IBO Agreement applies. See [[membership/kyc-verification]].
+WealthVentures memberships aren't refundable in general. You can cancel at any time and keep access until the end of the month you've paid for. If the law in your country gives you a right to withdraw, contact support.
 
 ## After 14 days
 
-After the 14-day window, fees already paid are generally not refundable. You can still cancel at any time to stop future charges; see [[payments-billing/cancel-subscription]].
-
-## What happens to earnings
-
-If you requested a refund after making sales, any commission paid on a sale that is itself later refunded is reversed. Commissions on sales that stand are not affected by your own refund.
+License fees already paid are generally not refundable. You can still cancel to stop future charges. See [[membership/how-to-cancel-or-restore-your-ibo-license]].
 
 ## Related articles
 
-- [[payments-billing/cancel-subscription]]
-- [[payments-billing/license-fees-explained]]
-- [[membership/kyc-verification]]
+- [[membership/how-to-cancel-or-restore-your-ibo-license]]
+- [[membership/how-to-become-an-ibo]]
+- [[account/account-settings/contact-support]]

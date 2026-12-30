@@ -2,61 +2,50 @@
 title: "What happens if a payment fails"
 category: "Payments & billing"
 subcategory: null
-summary: "A failed license payment starts a 24-hour grace period; fix the card in time to keep Active or Qualified status."
+summary: "If a renewal payment fails, use Retry payment on the banner and pay by the date shown to keep your membership."
 aliases:
   - "card declined"
   - "payment failed"
-  - "my account is paused"
+  - "retry payment"
   - "lapsed license"
   - "grace period"
 related:
-  - "[[payments-billing/update-payment-card]]"
-  - "[[membership/membership-statuses]]"
-  - "[[in-app-features/gold-points-basics]]"
+  - "[[payments-billing/how-to-add-change-or-remove-a-payment-card]]"
+  - "[[membership/understand-account-status-banners-and-what-to-do]]"
+  - "[[membership/how-to-cancel-or-restore-your-ibo-license]]"
 escalate_if:
-  - "payment keeps failing after the card was updated and the bank confirms no block"
-  - "member was paused even though they paid within 24 hours"
-  - "member was charged but the account still shows Paused"
+  - "retry keeps failing with a card the bank says is fine"
+  - "membership ended although the member paid by the date shown"
 cta:
-  label: "Update payment method"
-  url: "/settings?tab=billing"
-updated: 2026-09-15
+  label: "Open WealthQuest membership"
+  url: "/membership"
+updated: 2026-12-30
 ---
 
 # What happens if a payment fails
 
-If your monthly license payment fails, nothing changes straight away. You get a **24-hour grace period** to fix it.
+If your renewal payment fails, you see the banner **Your payment didn't go through** and we email you.
 
-## During the 24-hour grace period
+## Fix it
 
-- You keep your full Active or Qualified status.
-- Sales made during the grace period still count and generate BV as normal.
-- We email you and show a banner in the Back Office.
+1. Go to your **Dashboard** or **Products > Subscriptions**.
+2. Click **Retry payment**.
+3. Use the same card or choose another one, and pay by the date shown.
 
-## Fix a failed payment
+The banner disappears once the payment succeeds.
 
-1. Go to **Profile settings → Billing**.
-2. Update the card or add a new one (see [[payments-billing/update-payment-card]]).
-3. Select **Retry payment**. The banner clears once the payment succeeds.
+## Why cards are declined
 
-Common reasons a card is declined: expired card, insufficient funds, or your bank blocking an international or recurring charge. Call your bank if the retry fails again.
+Common reasons are an expired card, not enough funds, or a bank blocking an international or recurring charge. If a retry fails again, call your bank or use another card.
 
-## If the grace period ends unpaid
+## If you don't pay by the date shown
 
-Your status changes to **Enrolled — Paused Activation**:
+Your membership ends and you stop earning. The failed payment can also lower your volume and rank straight away, so fix it as soon as you can.
 
-- You earn nothing new while paused.
-- Your account, verification (KYC) record, tree position, sales history and rank are **kept**.
-- Commissions you already earned on sales made while you were current are still paid.
-- Reward Gold Points are held for 90 days; Compensation Gold Points are never lost.
-
-As soon as a payment goes through, your status comes back automatically with no re-qualification. Your rank may take a while to recover, because rank is based on a rolling 31-day volume total and no volume counted while you were paused.
-
-The grace period does not apply if you cancel your license yourself.
+> **Tip:** Keep a second card on file. If your default card is declined, the fallback is charged instead.
 
 ## Related articles
 
-- [[payments-billing/update-payment-card]]
-- [[membership/membership-statuses]]
-- [[in-app-features/gold-points-basics]]
-- [[in-app-features/rank-progress]]
+- [[payments-billing/how-to-add-change-or-remove-a-payment-card]]
+- [[membership/understand-account-status-banners-and-what-to-do]]
+- [[membership/how-to-cancel-or-restore-your-ibo-license]]
